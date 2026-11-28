@@ -1,0 +1,1 @@
+This is an educational project created to warn about scams! The file is shutting down your PC.
